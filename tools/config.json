@@ -1,0 +1,33 @@
+{
+ "n": 5658,
+ "name": "Kitchen Safety Guide",
+ "function": "Interactive kitchen safety guide with educational guidance, myths and truths and FAQs",
+ "palette": "#ffd670",
+ "layout": "cross",
+ "port": 56580,
+ "defaults": [
+  14.0,
+  3.5,
+  1.0,
+  7.0
+ ],
+ "result": [
+  10.5,
+  1.5,
+  10.5,
+  25.0
+ ],
+ "inputs": [
+  "Topics to learn (kitchen safety habits)",
+  "Topics already covered",
+  "Topics per week",
+  "Weeks of study"
+ ],
+ "outputs": [
+  "Topics left",
+  "Needed per week",
+  "Projected covered",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M28 52 h64 l-6 44 H34 Z M22 52 h76 M60 52 V34 M44 34 h32\" fill=\"none\" stroke=\"#ffd670\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M46 74 h28\" stroke=\"#ffd670\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
